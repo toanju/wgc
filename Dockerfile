@@ -1,4 +1,4 @@
-FROM docker.io/alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM docker.io/alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 ARG WG_INTERFACE=wgc0
 ENV WG_INTERFACE=${WG_INTERFACE}
@@ -6,9 +6,9 @@ ENV WG_INTERFACE=${WG_INTERFACE}
 # renovate: datasource=repology depName=alpine_3_24/iptables
 ENV IPTABLES_VERSION="1.8.13-r0"
 # renovate: datasource=repology depName=alpine_3_24/sudo
-ENV SUDO_VERSION="1.9.17_p2-r2"
+ENV SUDO_VERSION="1.9.17_p2-r4"
 # renovate: datasource=repology depName=alpine_3_24/wireguard-tools-wg-quick
-ENV WIREGUARD_TOOLS_WG_QUICK_VERSION="1.0.20260223-r0"
+ENV WIREGUARD_TOOLS_WG_QUICK_VERSION="1.0.20260223-r1"
 
 RUN apk --no-cache add \
   iptables=${IPTABLES_VERSION} \
