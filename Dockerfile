@@ -3,11 +3,11 @@ FROM docker.io/alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5
 ARG WG_INTERFACE=wgc0
 ENV WG_INTERFACE=${WG_INTERFACE}
 
-# renovate: datasource=repology depName=alpine_3_24/iptables
+# renovate: datasource=repology depName=alpine_3_25/iptables
 ENV IPTABLES_VERSION="1.8.13-r0"
-# renovate: datasource=repology depName=alpine_3_24/sudo
+# renovate: datasource=repology depName=alpine_3_25/sudo
 ENV SUDO_VERSION="1.9.17_p2-r4"
-# renovate: datasource=repology depName=alpine_3_24/wireguard-tools-wg-quick
+# renovate: datasource=repology depName=alpine_3_25/wireguard-tools-wg-quick
 ENV WIREGUARD_TOOLS_WG_QUICK_VERSION="1.0.20260223-r1"
 
 RUN apk --no-cache add \
