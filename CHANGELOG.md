@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.0](https://github.com/toanju/wgc/compare/0.5.6...0.6.0) (2026-12-06)
+
+
+### Features
+
+* **deps:** update docker.io/alpine docker tag to v3.25.0 ([21a58ce](https://github.com/toanju/wgc/commit/21a58ced49df92fcfb829e45631b1c91497c4d45))
+* **deps:** update docker.io/alpine docker tag to v3.25.0 ([#215](https://github.com/toanju/wgc/issues/215)) ([b6ad204](https://github.com/toanju/wgc/commit/b6ad204874d8807a2be19b9b6b742699a5f467cc))
+
 ## [0.5.6](https://github.com/toanju/wgc/compare/0.5.5...0.5.6) (2026-11-11)
 
 
